@@ -18,4 +18,4 @@ export class LoginComponent {
 You need to define the variable selector and implement the render function.
 
 render(): This will be called by the engine and the result will be embedded into the Page.
-this.selector: specifies the html element for your component. For example: ```js this.selector = 'login'```will render the output of render into any <login> element.
+this.selector: specifies the html element for your component. For example: ```this.selector = 'login'```will render the output of render into any <login> element.
