@@ -23,3 +23,34 @@ export class LoginComponent {
 ```
 
 As you can see, we injected the class greeter into our Login Component.
+
+But to make this work, we need to declair Greeter in our main.js file.
+
+```js
+
+import { LoginComponent } from './components/login.component.js';
+import { Nails } from './nails/nails.js'
+import { Greeter } from './modules/injectme.module.js';
+
+window.nails = new Nails({
+    el: "body",
+    data: {
+    },
+    methods: {
+        onInit() {
+        },
+        onMounted(currentState) {
+        },
+    },
+    components: [
+        LoginComponent, NavbarComponent
+    ],   
+    declarations: [
+        Greeter
+    ]
+});
+
+```
+
+We did so by adding the declarations array to the constructor. The Framework will automatically instantiate it and 
+keeps track of it. 
