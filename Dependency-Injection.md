@@ -24,13 +24,26 @@ export class LoginComponent {
 
 As you can see, we injected the class greeter into our Login Component.
 
+The class greeter looks like this:
+
+```js
+export class Greeter{
+    constructor(){
+    }
+    greet(name){
+        return 'Hi, ' + name;
+    }
+
+}
+
+```
 But to make this work, we need to declair Greeter in our main.js file.
 
 ```js
 
 import { LoginComponent } from './components/login.component.js';
 import { Nails } from './nails/nails.js'
-import { Greeter } from './modules/injectme.module.js';
+import { Greeter } from './modules/greeter.module.js';
 
 window.nails = new Nails({
     el: "body",
