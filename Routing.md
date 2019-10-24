@@ -5,7 +5,7 @@ First import the Router
 import { Router } from './nails/coreComponents/router.component.js';
 ````
 
-Then declare it in the Components array:
+Then declare it in the Components array and add the router to the routes array:
 
 ```js
 window.nails = new Nails({
@@ -41,3 +41,6 @@ window.nails = new Nails({
 });
 
 ```
+
+guard is a function which returns true or false. If true, the router will render the component into the view. 
+If false, the  router will not render the component but instead it will render  an empty div
