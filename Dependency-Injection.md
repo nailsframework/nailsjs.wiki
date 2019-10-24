@@ -21,3 +21,5 @@ export class LoginComponent {
   }
 }
 ```
+
+As you can see, we injected the class greeter into our Login Component.
