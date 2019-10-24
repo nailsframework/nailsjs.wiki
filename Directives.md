@@ -36,3 +36,27 @@ nails.state.data.boolValue=false
 ``` 
 into your console. The element will disappear instantly.
 
+
+Of course you can do much more with directives.
+
+Nails also features n-for which is basically  a for loop which renders the DOM.
+
+Heres an example
+
+```html
+
+<table style="width:100%">
+                <tr>
+                    <th>Firstname</th>
+                    <th>Lastname</th>
+                    <th>Age</th>
+                </tr>
+                <tr n-for="let object of sample">
+                    <td>{{object.name}}</td>
+                    <td>{{object.lastname}}</td>
+                    <td>{{whoami}}</td>
+                </tr>
+  
+            </table>
+```
+
