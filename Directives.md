@@ -46,17 +46,17 @@ Heres an example
 ```html
 
 <table style="width:100%">
-                <tr>
-                    <th>Firstname</th>
-                    <th>Lastname</th>
-                    <th>Age</th>
-                </tr>
-                <tr n-for="let object of sample">
-                    <td>{{object.name}}</td>
-                    <td>{{object.lastname}}</td>
-                    <td>{{whoami}}</td>
-                </tr>
+      <tr>
+          <th>Firstname</th>
+          th>Lastname</th>
+          <th>Age</th>
+      </tr>
+      <tr n-for="let object of sample">
+          <td>{{object.name}}</td>
+          <td>{{object.lastname}}</td>
+          <td>{{whoami}}</td>
+      </tr>
   
-            </table>
+</table>
 ```
 
