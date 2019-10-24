@@ -60,3 +60,9 @@ Heres an example
 </table>
 ```
 
+**Note for Framework developers:**
+
+NailsJS will let the directive render the content of all child attribute first, before the engine will render everything else. For that reason, please don't remove any interpolation which are not subject of your directive.
+
+
+
