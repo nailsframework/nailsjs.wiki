@@ -15,4 +15,6 @@ export class LoginComponent {
 
   render() {
     /*html*/
+    return `<div></div>`
+}
 ```
