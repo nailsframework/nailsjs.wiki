@@ -23,3 +23,16 @@ Done that, we can update our div like this:
 ```html
 <div n-if="boolValue">i'm here when boolValue is true</div>
 ````
+
+If you reload the page now, you will see the text "I'm here when boolValue is true" rendert somewhere in your page.
+
+What happend?
+
+Nails detected the directive in your element and indexed the element to the active elements. Also it linked boolValue to your element. 
+
+You can test this, by opening your dev tools and enter 
+```js
+nails.state.data.boolValue=false
+``` 
+into your console. The element will disappear instantly.
+
