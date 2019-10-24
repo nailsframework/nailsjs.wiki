@@ -17,3 +17,9 @@ data: {
 } 
 
 ```
+
+Done that, we can update our div like this:
+
+```html
+<div n-if="boolValue">i'm here when boolValue is true</div>
+````
