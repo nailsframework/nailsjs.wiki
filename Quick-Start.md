@@ -25,3 +25,5 @@ To start the server manually, run
 npm start
 ```
 
+And change the Webpack mode form Production to development
+
